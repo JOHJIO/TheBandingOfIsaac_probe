@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SDL_LuaGameTest", "SDL_LuaGameTest\SDL_LuaGameTest.vcxproj", "{FB957A73-61E4-4649-A9D6-E11260AF3BFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Debug|x64.ActiveCfg = Debug|x64
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Debug|x64.Build.0 = Debug|x64
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Debug|x86.ActiveCfg = Debug|Win32
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Debug|x86.Build.0 = Debug|Win32
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Release|x64.ActiveCfg = Release|x64
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Release|x64.Build.0 = Release|x64
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Release|x86.ActiveCfg = Release|Win32
+		{FB957A73-61E4-4649-A9D6-E11260AF3BFB}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {021BE5C3-890E-4D99-BE4D-09677D0056B0}
+	EndGlobalSection
+EndGlobal

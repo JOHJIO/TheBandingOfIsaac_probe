@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="scripts">
+      <UniqueIdentifier>{5a589f56-92a4-48f2-9a0c-9c0fc2ac446f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="game">
+      <UniqueIdentifier>{2cbba4ee-49a8-4bd9-ba8e-b7b1636862ef}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager.cpp">
+      <Filter>game</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionManager.cpp">
+      <Filter>game</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionBox.cpp">
+      <Filter>game</Filter>
+    </ClCompile>
+    <ClCompile Include="MapGenerater.cpp">
+      <Filter>game</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="player.lua">
+      <Filter>scripts</Filter>
+    </None>
+    <None Include="bullet.lua">
+      <Filter>scripts</Filter>
+    </None>
+    <None Include="item.lua">
+      <Filter>scripts</Filter>
+    </None>
+    <None Include="enemy.lua">
+      <Filter>scripts</Filter>
+    </None>
+    <None Include="map.lua">
+      <Filter>scripts</Filter>
+    </None>
+    <None Include="GamePlay.lua">
+      <Filter>scripts</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TextureManager.hpp">
+      <Filter>game</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionManager.hpp">
+      <Filter>game</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionBox.hpp">
+      <Filter>game</Filter>
+    </ClInclude>
+    <ClInclude Include="MapGenerater.hpp">
+      <Filter>game</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
